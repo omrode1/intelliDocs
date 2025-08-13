@@ -1,0 +1,25 @@
+# Core PDF processing - using more compatible versions
+PyPDF2==3.0.1
+# PyMuPDF==1.23.8  # Commented out due to compilation issues
+# fitz==0.0.1.dev2  # Alternative PyMuPDF package - may not work
+# docling==0.1.0  # Commented out - not essential for MVP
+
+# Vector database and embeddings
+chromadb==0.4.22
+sentence-transformers==2.2.2
+
+# LLM integration - commented out due to compilation issues
+# llama-cpp-python==0.2.23  # Requires OpenMP libraries and complex compilation
+
+# Utilities
+python-dotenv==1.0.0
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+
+# Data processing
+numpy==1.24.3
+pandas==2.0.3
+
+# PDF creation (for testing)
+reportlab==4.0.4

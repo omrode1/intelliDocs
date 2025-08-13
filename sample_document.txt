@@ -1,0 +1,24 @@
+
+        IntelliDocs is an intelligent document analysis system that uses advanced AI techniques
+        to process and understand PDF documents. The system combines multiple technologies:
+        
+        1. PDF Processing: Uses PyMuPDF and PyPDF2 for robust text extraction
+        2. Text Chunking: Intelligent chunking with configurable overlap for optimal search
+        3. Semantic Embeddings: Uses sentence-transformers for understanding document meaning
+        4. Vector Search: ChromaDB for fast similarity-based document retrieval
+        
+        The system is designed to handle various document types including:
+        - Legal documents and contracts
+        - Research papers and academic literature
+        - Technical specifications and manuals
+        - Policy documents and regulations
+        
+        Key features include:
+        - Natural language querying
+        - Cross-document comparison
+        - High-accuracy retrieval
+        - Extensible architecture for specialized tools
+        
+        This demonstration shows how IntelliDocs can process documents and answer questions
+        using semantic understanding rather than simple keyword matching.
+        
